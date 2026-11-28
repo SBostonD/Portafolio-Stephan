@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About & Toolkit — Stephan Wolfgang Deichert Iñiguez</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/about.css" />
+</head>
+<body>
+  <div id="ambient-bg" class="ambient-canvas" aria-hidden="true"></div>
+
+  <div class="app-wrapper">
+    <header id="site-header" class="site-header"></header>
+
+    <main>
+      <section class="about-grid">
+        <div class="sheet-panel">
+          <span id="artist-dossier-badge" class="sticker-badge">Artist Dossier // Stephan Wolfgang Deichert Iñiguez</span>
+          <h1 id="bio-headline" class="bio-headline">
+            Building playable worlds from rough thumbnail sketches to real-time 3D scenes.
+          </h1>
+          <div id="bio-paragraphs"></div>
+          <div id="bio-stats" class="stats-row"></div>
+        </div>
+
+        <div class="sheet-panel">
+          <span class="hand-note" style="color: var(--accent-red);">Software &amp; Production Stack</span>
+          <h2 class="section-heading" style="font-size: 1.6rem;">3D &amp; 2D Toolkit</h2>
+          <div id="toolkit-grid" class="toolkit-grid"></div>
+        </div>
+      </section>
+
+      <section class="bottom-split">
+        <div class="sheet-panel">
+          <span class="hand-note" style="color: var(--accent-green);">Credits &amp; Studios</span>
+          <h2 class="section-heading" style="font-size: 1.6rem;">Experience</h2>
+          <div id="experience-timeline" class="timeline-list"></div>
+        </div>
+
+        <div id="contact" class="sheet-panel">
+          <span class="sticker-badge" style="background: var(--accent-red); color: #fff;">Say Hello</span>
+          <h2 class="section-heading" style="font-size: 1.6rem; margin-top: 10px;">
+            Start a World Together
+          </h2>
+          <p id="direct-email-hint" style="font-size: 0.9rem; color: var(--ink-muted); margin-top: 4px;"></p>
+
+          <form id="contact-form" class="contact-form">
+            <div class="form-group">
+              <label for="sender-name">Nombre / Estudio</label>
+              <input id="sender-name" class="form-input" type="text" placeholder="Ej. Studio / Ana López" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-email">Correo electrónico</label>
+              <input id="sender-email" class="form-input" type="email" placeholder="tu@correo.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-msg">Detalles del proyecto (Environment, 3D Props, Ilustración)</label>
+              <textarea id="sender-msg" class="form-textarea" rows="4" placeholder="Cuéntame sobre el mundo o pieza que quieres crear..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-tactile btn-tactile--primary">
+              Enviar Mensaje ✉
+            </button>
+            <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+  </div>
+
+  <script src="js/services/apiService.js"></script>
+  <script src="js/components/ambientBg.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/components/footer.js"></script>
+  <script src="js/about.js"></script>
+</body>
+</html>

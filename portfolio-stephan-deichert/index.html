@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stephan Wolfgang Deichert Iñiguez — Environment Artist, 3D Artist & Illustrator</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+<body>
+  <div id="ambient-bg" class="ambient-canvas" aria-hidden="true"></div>
+
+  <div class="app-wrapper">
+    <header id="site-header" class="site-header"></header>
+
+    <main>
+      <section class="hero-section">
+        <div class="hero-copy">
+          <span id="hero-availability" class="sticker-badge">
+            OPEN FOR STUDIO ROLES & FREELANCE 2026
+          </span>
+
+          <span id="hero-artist-name" class="hero-artist-tag">
+            Portfolio // Stephan Wolfgang Deichert Iñiguez
+          </span>
+
+          <h1 class="hero-title">
+            Environment Artist,<br />
+            <span class="highlight-block">3D Artist</span> &amp;<br />
+            Illustrator.
+          </h1>
+
+          <p id="hero-tagline" class="hero-subtitle">
+            Crafting atmospheric worlds, modular 3D environments &amp; narrative illustrations.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work-gallery" class="btn-tactile btn-tactile--primary">
+              Explorar Mundos ↓
+            </a>
+            <a href="about.html" class="btn-tactile">
+              Pipeline &amp; Toolkit →
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-frame">
+          <span id="hero-showcase-note" class="hero-frame__pin">
+            Proyecto destacado
+          </span>
+          <img
+            id="hero-showcase-img"
+            class="hero-frame__img"
+            src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80"
+            alt="Featured 3D Environment Showcase"
+          />
+          <div class="hero-frame__meta">
+            <div>
+              <div id="hero-showcase-title" class="hero-frame__title">
+                Sunken Observatory — Real-Time UE5
+              </div>
+              <div id="hero-showcase-specs" class="hero-frame__specs">
+                Unreal Engine 5.4 • Blender • Substance Designer
+              </div>
+            </div>
+            <span class="hand-note" style="color: var(--accent-red);">Featured</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="work-gallery" aria-labelledby="gallery-title">
+        <div class="gallery-header">
+          <div>
+            <span class="hand-note" style="color: var(--accent-red);">Portafolio por Bloques // 2022—2026</span>
+            <h2 id="gallery-title" class="section-heading">Proyectos &amp; Colecciones</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filtrar proyectos por sección">
+            <button class="filter-btn active" data-filter="comida-para-pichones">Comida para Pichones</button>
+            <button class="filter-btn" data-filter="all">Todas las Secciones</button>
+            <button class="filter-btn" data-filter="auralab">Auralab</button>
+            <button class="filter-btn" data-filter="ilustracion">Ilustración</button>
+            <button class="filter-btn" data-filter="3d-personal">3D Personal</button>
+          </div>
+        </div>
+
+        <div id="projects-container" class="sections-stack"></div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+  </div>
+
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div id="modal-body" class="modal-sheet"></div>
+  </div>
+
+  <script src="js/services/apiService.js"></script>
+  <script src="js/components/ambientBg.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/components/footer.js"></script>
+  <script src="js/components/projectModal.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

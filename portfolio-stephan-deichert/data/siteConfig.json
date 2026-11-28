@@ -1,0 +1,111 @@
+{
+  "artistName": "STEPHAN WOLFGANG DEICHERT IÑIGUEZ",
+  "shortName": "STEPHAN DEICHERT",
+  "roleTitle": "Environment Artist • 3D & 2D Artist • Tech Artist",
+  "tagline": "Crafting atmospheric worlds, modular 3D environments, technical art & narrative illustrations.",
+  "availability": "OPEN FOR STUDIO ROLES & FREELANCE 2026",
+  "location": "Guadalajara, MX (Remote Worldwide)",
+  "email": "contact@stephandeichert.com",
+  "logo": {
+    "type": "svg",
+    "text": "SWD//3D",
+    "subtitle": "WORLD-BUILDING LAB"
+  },
+  "heroShowcase": {
+    "title": "Comida para Pichones — Environment & Prop Kit",
+    "note": "In-Engine Unity + Blender Stylized Assets (2026)",
+    "image": "./assets/projects/comida-para-pichones/gameplay-pichon.jpg",
+    "specs": "Unity • Blender • Substance Painter"
+  },
+  "bio": {
+    "headline": "Building playable worlds from rough thumbnail sketches to real-time 3D scenes.",
+    "paragraphs": [
+      "Soy Stephan Wolfgang Deichert Iñiguez, Environment Artist, Artista 3D/2D, Tech Artist e Ilustrador enfocado en la creación de escenarios narrativos, arquitectura estilizada y composición atmosférica para videojuegos y experiencias visuales.",
+      "Mi flujo de trabajo combina la espontaneidad de la ilustración y el sketchbook tradicional con pipelines técnicos de modelado modular, arte técnico en motor y dirección visual."
+    ],
+    "stats": [
+      {
+        "label": "Years Worldbuilding",
+        "value": "3+"
+      },
+      {
+        "label": "Shipped Titles / Mods",
+        "value": "8"
+      },
+      {
+        "label": "Coffee & Ink",
+        "value": "100%"
+      }
+    ]
+  },
+  "toolkit": [
+    {
+      "name": "Blender",
+      "category": "3D Modeling & Environment",
+      "tag": "MAIN"
+    },
+    {
+      "name": "Unity",
+      "category": "Level Art, Lighting & Tech Art",
+      "tag": "REAL-TIME"
+    },
+    {
+      "name": "Substance Painter",
+      "category": "3D Texturing & Materials",
+      "tag": "TEXTURES"
+    },
+    {
+      "name": "Nomad Sculpt",
+      "category": "3D Organic & Character Sculpt",
+      "tag": "SCULPT"
+    },
+    {
+      "name": "Procreate",
+      "category": "Thumbnails & Sketchbook",
+      "tag": "SKETCH"
+    },
+    {
+      "name": "Unreal Engine 5",
+      "category": "Basic Scene Setup & Lighting",
+      "tag": "BASIC"
+    }
+  ],
+  "experience": [
+    {
+      "period": "2026 — A la fecha",
+      "role": "3D & 2D Artist, Tech Artist & Environment Artist",
+      "studio": "Comida para Pichones (Videojuego)",
+      "details": "Desarrollo visual integral: diseño y armado de entornos (Environment Art), creación de assets 3D y 2D, e implementación técnica, iluminación y optimización en motor."
+    },
+    {
+      "period": "2025 — 2026",
+      "role": "3D Artist & Project Manager (Servicio Social)",
+      "studio": "Auralab (Videomapping)",
+      "details": "Modelado y preparación de activos 3D para proyección arquitectónica/videomapping, además de coordinación de entregas, tiempos y flujo de producción como Project Manager."
+    },
+    {
+      "period": "2022 — A la fecha",
+      "role": "Freelance Illustrator",
+      "studio": "Proyectos Independientes & Encargos",
+      "details": "Creación de ilustraciones originales por cuenta propia, estudios de color, diseño de escenarios 2D y arte narrativo."
+    }
+  ],
+  "socials": [
+    {
+      "name": "ArtStation",
+      "url": "https://artstation.com"
+    },
+    {
+      "name": "Behance",
+      "url": "https://behance.net"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com"
+    }
+  ]
+}
