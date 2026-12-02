@@ -47,21 +47,24 @@
           <p id="direct-email-hint" style="font-size: 0.9rem; color: var(--ink-muted); margin-top: 4px;"></p>
 
           <form id="contact-form" class="contact-form">
+            <input type="hidden" name="access_key" value="64056f40-ce2f-4d3b-8c98-e32742c4e7a0" />
             <div class="form-group">
               <label for="sender-name">Nombre / Estudio</label>
-              <input id="sender-name" class="form-input" type="text" placeholder="Ej. Studio / Ana López" required />
+              <input id="sender-name" name="name" class="form-input" type="text" placeholder="Ej. Studio / Ana López" autocomplete="name" maxlength="100" required />
             </div>
 
             <div class="form-group">
               <label for="sender-email">Correo electrónico</label>
-              <input id="sender-email" class="form-input" type="email" placeholder="tu@correo.com" required />
+              <input id="sender-email" name="email" class="form-input" type="email" placeholder="tu@correo.com" autocomplete="email" maxlength="160" required />
             </div>
 
             <div class="form-group">
               <label for="sender-msg">Detalles del proyecto (Environment, 3D Props, Ilustración)</label>
-              <textarea id="sender-msg" class="form-textarea" rows="4" placeholder="Cuéntame sobre el mundo o pieza que quieres crear..." required></textarea>
+              <textarea id="sender-msg" name="message" class="form-textarea" rows="4" placeholder="Cuéntame sobre el mundo o pieza que quieres crear..." maxlength="5000" required></textarea>
             </div>
 
+            <input type="checkbox" name="botcheck" class="web3forms-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="h-captcha" data-captcha="true" data-lang="es"></div>
             <button type="submit" class="btn-tactile btn-tactile--primary">
               Enviar Mensaje ✉
             </button>
@@ -78,6 +81,8 @@
   <script src="js/components/ambientBg.js"></script>
   <script src="js/components/navbar.js"></script>
   <script src="js/components/footer.js"></script>
+  <script src="https://web3forms.com/client/script.js" async defer></script>
+  <script src="js/services/web3FormsService.js"></script>
   <script src="js/about.js"></script>
 </body>
 </html>

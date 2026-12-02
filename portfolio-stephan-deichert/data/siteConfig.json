@@ -5,16 +5,16 @@
   "tagline": "Crafting atmospheric worlds, modular 3D environments, technical art & narrative illustrations.",
   "availability": "OPEN FOR STUDIO ROLES & FREELANCE 2026",
   "location": "Guadalajara, MX (Remote Worldwide)",
-  "email": "contact@stephandeichert.com",
+  "email": "contact",
   "logo": {
     "type": "svg",
     "text": "SWD//3D",
-    "subtitle": "WORLD-BUILDING LAB"
+    "subtitle": "WORLD-BUILDING"
   },
   "heroShowcase": {
     "title": "Comida para Pichones — Environment & Prop Kit",
     "note": "In-Engine Unity + Blender Stylized Assets (2026)",
-    "image": "./assets/projects/comida-para-pichones/gameplay-pichon.jpg",
+    "image": "https://tlcysamsnijpygugqszj.supabase.co/storage/v1/object/public/imagenes/comida%20para%20pichones/rn_image_picker_lib_temp_aef696d3-61cd-4efe-bbb1-ec79ab2d1878.png",
     "specs": "Unity • Blender • Substance Painter"
   },
   "bio": {
